@@ -1,7 +1,7 @@
 {
-  "name": "soundbase-plugin-template",
-  "version": "0.1.14",
-  "description": "Starting point for a SoundBase plugin: a synthetic spectrum analyzer served by the plugin shell.",
+  "name": "soundbase-plugin-sdrplay-nrsp",
+  "version": "0.1.0",
+  "description": "SoundBase plugin: SDRplay nRSP-ST as a spectrum analyzer, over its SDRconnect WebSocket API.",
   "license": "BUSL-1.1",
   "type": "module",
   "main": "main.js",
@@ -16,11 +16,15 @@
     "smoke": "node scripts/smoke.mjs",
     "rename": "node scripts/rename.mjs",
     "bump": "node scripts/bump-version.mjs",
-    "pack:release": "node scripts/pack-release.mjs"
+    "pack:release": "node scripts/pack-release.mjs",
+    "fake": "node scripts/fake-nrsp.mjs",
+    "live-check": "node scripts/live-check.mjs"
   },
   "dependencies": {
     "@soundbase/plugin-contract": "^0.14.0",
-    "@soundbase/plugin-shell": "^0.14.0"
+    "@soundbase/plugin-shell": "^0.14.0",
+    "multicast-dns": "^7.2.5",
+    "ws": "^8.23.1"
   },
   "soundbase": {
     "template": {
